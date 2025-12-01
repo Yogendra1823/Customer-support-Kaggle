@@ -1,0 +1,14 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: cs-agent-service
+spec:
+  template:
+    spec:
+      containers:
+      - image: gcr.io/YOUR_PROJECT_ID/cs-agent:latest
+        env:
+        - name: LLM_API_KEY
+          value: "REPLACE_WITH_SECRET"
+        ports:
+        - containerPort: 8080

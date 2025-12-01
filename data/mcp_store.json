@@ -1,0 +1,409 @@
+[
+  {
+    "event": "intake",
+    "ticket": {
+      "id": "TICKET-001",
+      "from": "customer@example.com",
+      "subject": "App not working - urgent",
+      "body": "The app crashes every time I upload a file. Please fix ASAP, this is urgent.",
+      "created_at": "2025-11-30T10:00:00Z",
+      "trace_id": "b0986cf7-efe0-4265-aff6-389f2a19b101"
+    }
+  },
+  {
+    "event": "intake",
+    "ticket": {
+      "id": "TICKET-001",
+      "from": "customer@example.com",
+      "subject": "App not working - urgent",
+      "body": "The app crashes every time I upload a file. Please fix ASAP, this is urgent.",
+      "created_at": "2025-11-30T10:00:00Z",
+      "trace_id": "0def464c-1de5-4b3d-a435-d2ae4a7e92e3"
+    }
+  },
+  {
+    "event": "intermediate",
+    "ticket": {
+      "id": "TICKET-001",
+      "customer_id": "customer@example.com",
+      "raw_body": "The app crashes every time I upload a file. Please fix ASAP, this is urgent.",
+      "sanitized_body": "The app crashes every time I upload a file. Please fix ASAP, this is urgent.",
+      "subject": "App not working - urgent",
+      "timestamp": "2025-11-30T10:00:00Z",
+      "status": "new",
+      "trace_id": "df885397-d3ef-40df-a3f9-0f147666f051",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "High",
+        "confidence": 0.95
+      },
+      "sentiment": {
+        "score": -0.8,
+        "label": "NEGATIVE",
+        "emotion": "frustration"
+      }
+    },
+    "trace_id": "df885397-d3ef-40df-a3f9-0f147666f051"
+  },
+  {
+    "event": "final",
+    "ticket": {
+      "id": "TICKET-001",
+      "customer_id": "customer@example.com",
+      "raw_body": "The app crashes every time I upload a file. Please fix ASAP, this is urgent.",
+      "sanitized_body": "The app crashes every time I upload a file. Please fix ASAP, this is urgent.",
+      "subject": "App not working - urgent",
+      "timestamp": "2025-11-30T10:00:00Z",
+      "status": "new",
+      "trace_id": "df885397-d3ef-40df-a3f9-0f147666f051",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "High",
+        "confidence": 0.95
+      },
+      "sentiment": {
+        "score": -0.8,
+        "label": "NEGATIVE",
+        "emotion": "frustration"
+      },
+      "draft_reply": "Hello,\n\nThank you for contacting us regarding 'App not working - urgent'. I understand this is frustrating and I want to help resolve this immediately.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "final_reply": "Hello,\n\nThank you for contacting us regarding 'App not working - urgent'. I understand this is frustrating and I want to help resolve this immediately.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "qa_meta": {
+        "status": "passed",
+        "issues": []
+      },
+      "summary": "Ticket TICKET-001 (General Inquiry) was resolved. Customer sentiment: frustration."
+    },
+    "trace_id": "df885397-d3ef-40df-a3f9-0f147666f051"
+  },
+  {
+    "event": "intermediate",
+    "ticket": {
+      "id": "TICKET-D5457F",
+      "customer_id": "interactive_user@example.com",
+      "raw_body": "I have canceled my ticket due to some issues refund as soon as possible",
+      "sanitized_body": "I have canceled my ticket due to some issues refund as soon as possible",
+      "subject": "I have canceled my ticket refund me",
+      "timestamp": "2025-12-01T12:00:00Z",
+      "status": "new",
+      "trace_id": "6d17461e-f52c-4bff-8c4e-99b25cd51c54",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      }
+    },
+    "trace_id": "6d17461e-f52c-4bff-8c4e-99b25cd51c54"
+  },
+  {
+    "event": "final",
+    "ticket": {
+      "id": "TICKET-D5457F",
+      "customer_id": "interactive_user@example.com",
+      "raw_body": "I have canceled my ticket due to some issues refund as soon as possible",
+      "sanitized_body": "I have canceled my ticket due to some issues refund as soon as possible",
+      "subject": "I have canceled my ticket refund me",
+      "timestamp": "2025-12-01T12:00:00Z",
+      "status": "new",
+      "trace_id": "6d17461e-f52c-4bff-8c4e-99b25cd51c54",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      },
+      "draft_reply": "Hello,\n\nThank you for contacting us regarding 'I have canceled my ticket refund me'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "final_reply": "Hello,\n\nThank you for contacting us regarding 'I have canceled my ticket refund me'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "qa_meta": {
+        "status": "passed",
+        "issues": []
+      },
+      "summary": "Ticket TICKET-D5457F (General Inquiry) was resolved. Customer sentiment: neutral."
+    },
+    "trace_id": "6d17461e-f52c-4bff-8c4e-99b25cd51c54"
+  },
+  {
+    "event": "intermediate",
+    "ticket": {
+      "id": "TICKET-977582",
+      "customer_id": "interactive_user@example.com",
+      "raw_body": "Refund me i'm cacelling my ticket",
+      "sanitized_body": "Refund me i'm cacelling my ticket",
+      "subject": "Ticket cancellation",
+      "timestamp": "2025-12-01T12:00:00Z",
+      "status": "new",
+      "trace_id": "f2950528-34dd-4c46-a6e1-593e8f1b244f",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      }
+    },
+    "trace_id": "f2950528-34dd-4c46-a6e1-593e8f1b244f"
+  },
+  {
+    "event": "final",
+    "ticket": {
+      "id": "TICKET-977582",
+      "customer_id": "interactive_user@example.com",
+      "raw_body": "Refund me i'm cacelling my ticket",
+      "sanitized_body": "Refund me i'm cacelling my ticket",
+      "subject": "Ticket cancellation",
+      "timestamp": "2025-12-01T12:00:00Z",
+      "status": "new",
+      "trace_id": "f2950528-34dd-4c46-a6e1-593e8f1b244f",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      },
+      "draft_reply": "Hello,\n\nThank you for contacting us regarding 'Ticket cancellation'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "final_reply": "Hello,\n\nThank you for contacting us regarding 'Ticket cancellation'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "qa_meta": {
+        "status": "passed",
+        "issues": []
+      },
+      "summary": "Ticket TICKET-977582 (General Inquiry) was resolved. Customer sentiment: neutral."
+    },
+    "trace_id": "f2950528-34dd-4c46-a6e1-593e8f1b244f"
+  },
+  {
+    "event": "intermediate",
+    "ticket": {
+      "id": "TICKET-D6786C",
+      "customer_id": "customer@example.com",
+      "raw_body": "i'm cancelling my ticket please refund me ",
+      "sanitized_body": "i'm cancelling my ticket please refund me ",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:14:19Z",
+      "status": "new",
+      "trace_id": "1caa501a-f57e-4d75-825e-07640c8fe2e9",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      }
+    },
+    "trace_id": "1caa501a-f57e-4d75-825e-07640c8fe2e9"
+  },
+  {
+    "event": "final",
+    "ticket": {
+      "id": "TICKET-D6786C",
+      "customer_id": "customer@example.com",
+      "raw_body": "i'm cancelling my ticket please refund me ",
+      "sanitized_body": "i'm cancelling my ticket please refund me ",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:14:19Z",
+      "status": "new",
+      "trace_id": "1caa501a-f57e-4d75-825e-07640c8fe2e9",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      },
+      "draft_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "final_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "qa_meta": {
+        "status": "passed",
+        "issues": []
+      },
+      "summary": "Ticket TICKET-D6786C (General Inquiry) was resolved. Customer sentiment: neutral."
+    },
+    "trace_id": "1caa501a-f57e-4d75-825e-07640c8fe2e9"
+  },
+  {
+    "event": "intermediate",
+    "ticket": {
+      "id": "TICKET-3B5297",
+      "customer_id": "customer@example.com",
+      "raw_body": "i want to cancel my ticket",
+      "sanitized_body": "i want to cancel my ticket",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:21:36Z",
+      "status": "new",
+      "trace_id": "4c3b0896-b486-4c9b-a1aa-883e7158e623",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      }
+    },
+    "trace_id": "4c3b0896-b486-4c9b-a1aa-883e7158e623"
+  },
+  {
+    "event": "final",
+    "ticket": {
+      "id": "TICKET-3B5297",
+      "customer_id": "customer@example.com",
+      "raw_body": "i want to cancel my ticket",
+      "sanitized_body": "i want to cancel my ticket",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:21:36Z",
+      "status": "new",
+      "trace_id": "4c3b0896-b486-4c9b-a1aa-883e7158e623",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      },
+      "draft_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "final_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "qa_meta": {
+        "status": "passed",
+        "issues": []
+      },
+      "summary": "Ticket TICKET-3B5297 (General Inquiry) was resolved. Customer sentiment: neutral."
+    },
+    "trace_id": "4c3b0896-b486-4c9b-a1aa-883e7158e623"
+  },
+  {
+    "event": "intermediate",
+    "ticket": {
+      "id": "TICKET-9A8FB6",
+      "customer_id": "customer@example.com",
+      "raw_body": "vghj",
+      "sanitized_body": "vghj",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:22:29Z",
+      "status": "new",
+      "trace_id": "46d17374-526b-4022-af20-83ec2e600605",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      }
+    },
+    "trace_id": "46d17374-526b-4022-af20-83ec2e600605"
+  },
+  {
+    "event": "final",
+    "ticket": {
+      "id": "TICKET-9A8FB6",
+      "customer_id": "customer@example.com",
+      "raw_body": "vghj",
+      "sanitized_body": "vghj",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:22:29Z",
+      "status": "new",
+      "trace_id": "46d17374-526b-4022-af20-83ec2e600605",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      },
+      "draft_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "final_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "qa_meta": {
+        "status": "passed",
+        "issues": []
+      },
+      "summary": "Ticket TICKET-9A8FB6 (General Inquiry) was resolved. Customer sentiment: neutral."
+    },
+    "trace_id": "46d17374-526b-4022-af20-83ec2e600605"
+  },
+  {
+    "event": "intermediate",
+    "ticket": {
+      "id": "TICKET-F28F56",
+      "customer_id": "customer@example.com",
+      "raw_body": "refund me",
+      "sanitized_body": "refund me",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:22:52Z",
+      "status": "new",
+      "trace_id": "23cb769f-98c3-444d-9f6b-810fd7f92698",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      }
+    },
+    "trace_id": "23cb769f-98c3-444d-9f6b-810fd7f92698"
+  },
+  {
+    "event": "final",
+    "ticket": {
+      "id": "TICKET-F28F56",
+      "customer_id": "customer@example.com",
+      "raw_body": "refund me",
+      "sanitized_body": "refund me",
+      "subject": "User Inquiry",
+      "timestamp": "2025-12-01T17:22:52Z",
+      "status": "new",
+      "trace_id": "23cb769f-98c3-444d-9f6b-810fd7f92698",
+      "labels": {
+        "category": "General Inquiry",
+        "urgency": "Low",
+        "confidence": 0.7
+      },
+      "sentiment": {
+        "score": 0.0,
+        "label": "NEUTRAL",
+        "emotion": "neutral"
+      },
+      "draft_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "final_reply": "Hello,\n\nThank you for contacting us regarding 'User Inquiry'.\n\nWe have received your request.\n\nBest regards,\nAI Support Team",
+      "qa_meta": {
+        "status": "passed",
+        "issues": []
+      },
+      "summary": "Ticket TICKET-F28F56 (General Inquiry) was resolved. Customer sentiment: neutral."
+    },
+    "trace_id": "23cb769f-98c3-444d-9f6b-810fd7f92698"
+  }
+]
